@@ -1,0 +1,5 @@
+frame,time_s,track_id,cx,cy,w,h,hits,decision,count,candidates
+318,10.611,12,1033,456,291,285,30,counted,1,1
+382,12.746,16,1031,381,437,128,54,counted,2,2
+459,15.315,21,1039,575,428,96,30,counted,3,3
+499,16.65,22,1044,500,213,126,36,counted,4,4
